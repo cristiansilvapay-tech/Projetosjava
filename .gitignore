@@ -1,0 +1,15 @@
+# Pastas de compilação da IDE e Java
+out/
+target/
+*.class
+
+# Configurações de projeto da IDE (IntelliJ)
+.idea/
+*.iml
+
+# Sua pasta de rascunhos pessoais (como você pediu)
+Projetos.Java/lab-testes/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
